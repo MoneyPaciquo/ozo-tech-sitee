@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ozotech.lovable.app/sitemap.xml
+Sitemap: https://www.ozotech.io/sitemap.xml

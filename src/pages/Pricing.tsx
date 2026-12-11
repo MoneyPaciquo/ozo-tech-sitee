@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, FileCheck, Map, BarChart3, Wrench, Sparkles, Database, ShoppingBag } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -65,6 +66,9 @@ const products = [
 const Pricing = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <link rel="canonical" href="https://www.ozotech.io/pricing" />
+      </Helmet>
       <Navbar />
       
       <main className="pt-24 pb-16">

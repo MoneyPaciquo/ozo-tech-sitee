@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import FeaturedArticle from "@/components/FeaturedArticle";
@@ -15,6 +16,9 @@ import Footer from "@/components/Footer";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <link rel="canonical" href="https://www.ozotech.io/" />
+      </Helmet>
       <Navbar />
       <Hero />
       <FeaturedArticle />
